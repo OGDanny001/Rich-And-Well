@@ -1,0 +1,1740 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Rich & Well</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700;900&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+    />
+    <style>
+      * {
+        font-family: "Montserrat", sans-serif;
+      }
+      .gradient-bg {
+        background: linear-gradient(
+          135deg,
+          #050e17 0%,
+          #0a2a4d 50%,
+          #050e17 100%
+        );
+      }
+      .card-gradient {
+        background: rgba(5, 14, 23, 0.75);
+        backdrop-filter: blur(20px);
+        -webkit-backdrop-filter: blur(20px);
+        border: 1px solid rgba(255, 255, 255, 0.12);
+      }
+      .btn-primary {
+        background: linear-gradient(90deg, #487319 0%, #a9b75e 100%);
+      }
+      .btn-primary:hover {
+        background: linear-gradient(90deg, #5a8c1f 0%, #bcd46f 100%);
+      }
+      .btn-blue {
+        background: linear-gradient(90deg, #1452b1 0%, #347db6 100%);
+      }
+      .btn-blue:hover {
+        background: linear-gradient(90deg, #1a64d8 0%, #3d8ec9 100%);
+      }
+      .slider-dot {
+        transition: all 0.3s ease;
+      }
+      .slider-dot.active {
+        background: #487319;
+        width: 20px;
+      }
+      .hero-radial {
+        background: radial-gradient(
+          ellipse at center,
+          #0a2a4d 0%,
+          transparent 70%
+        );
+      }
+    </style>
+  </head>
+  <body class="gradient-bg text-white">
+    <!-- Hero Background Container -->
+    <div class="relative">
+      <!-- Background Image -->
+      <div class="absolute inset-0">
+        <div class="absolute inset-0 hero-radial"></div>
+        <img
+          src="images/hero bg.png"
+          alt="Hero Background"
+          class="w-full h-full object-cover opacity-80"
+        />
+        <div
+          class="absolute inset-0 bg-gradient-to-r from-[#050e17]/95 via-[#050e17]/70 to-transparent"
+        ></div>
+      </div>
+
+      <!-- Header -->
+      <header class="fixed top-0 left-0 right-0 z-50">
+        <div class="pl-4 pr-4 sm:pl-6 sm:pr-6 lg:pl-20 lg:pr-8">
+          <div class="flex items-center justify-between h-28">
+            <div class="flex items-center space-x-1">
+              <img
+                src="images/logo.png"
+                alt="Rich & Well Logo"
+                class="h-20 w-auto"
+              />
+            </div>
+            <nav class="hidden lg:flex items-center space-x-6 text-xs">
+              <a
+                href="#"
+                class="text-white hover:text-white transition"
+                style="font-weight: 500"
+                >Home</a
+              >
+              <a
+                href="#"
+                class="text-gray-300 hover:text-white transition"
+                style="font-weight: 500"
+                >About Us</a
+              >
+              <a
+                href="#"
+                class="text-gray-300 hover:text-white transition"
+                style="font-weight: 500"
+                >Wellness Devices</a
+              >
+              <a
+                href="#"
+                class="text-gray-300 hover:text-white transition"
+                style="font-weight: 500"
+                >Opportunity</a
+              >
+              <a
+                href="#"
+                class="text-gray-300 hover:text-white transition"
+                style="font-weight: 500"
+                >Compensation Plan</a
+              >
+              <a
+                href="#"
+                class="text-gray-300 hover:text-white transition"
+                style="font-weight: 500"
+                >Testimonials</a
+              >
+              <a
+                href="#"
+                class="text-gray-300 hover:text-white transition"
+                style="font-weight: 500"
+                >FAQ</a
+              >
+              <a
+                href="#"
+                class="text-gray-300 hover:text-white transition"
+                style="font-weight: 500"
+                >Contact</a
+              >
+            </nav>
+            <div class="flex items-center space-x-3">
+              <button
+                class="text-sm border border-gray-600 px-5 py-2 rounded-lg hover:border-white transition text-gray-300"
+                style="font-weight: 500"
+              >
+                Login
+              </button>
+              <button
+                class="btn-primary px-6 py-2 rounded-lg text-sm"
+                style="font-weight: 500; color: #050e17"
+              >
+                Join Now
+              </button>
+            </div>
+          </div>
+        </div>
+      </header>
+
+      <!-- Hero Slider -->
+      <section class="relative min-h-screen">
+        <div
+          class="relative pl-4 pr-4 sm:pl-6 sm:pr-6 lg:pl-20 lg:pr-8 pt-40 pb-32"
+        >
+          <div class="lg:w-1/2">
+            <p
+              class="text-xs mb-4 tracking-wider uppercase"
+              style="color: #1452b1; font-weight: 500"
+            >
+              Drug-Free Frequency Wellness Technology
+            </p>
+            <h1
+              class="mb-6"
+              style="
+                font-size: 82px;
+                font-weight: 700;
+                line-height: 0.95;
+                letter-spacing: -2px;
+                text-transform: uppercase;
+              "
+            >
+              HEAL <span style="color: #1452b1; font-weight: 700">SMARTER.</span
+              ><br />
+              EARN <span style="color: #487319; font-weight: 700">FREELY.</span
+              ><br />
+              LIVE <span style="color: #ffc00a; font-weight: 700">FULLY.</span>
+            </h1>
+            <p
+              class="text-gray-300 mb-10 max-w-md text-sm leading-relaxed"
+              style="font-weight: 400"
+            >
+              The world's first full-spectrum wellness ecosystem combining
+              drug-free frequency wellness technology with life-changing income
+              opportunities.
+            </p>
+            <div class="flex flex-wrap gap-4 mb-12">
+              <button
+                class="btn-blue px-8 py-3 rounded-lg text-white text-sm flex items-center gap-3"
+                style="font-weight: 600"
+              >
+                Explore Devices
+                <i class="fas fa-arrow-right"></i>
+              </button>
+              <button
+                class="btn-primary px-8 py-3 rounded-lg text-sm flex items-center gap-3"
+                style="font-weight: 600; color: #050e17"
+              >
+                Join The Movement
+                <i class="fas fa-arrow-right"></i>
+              </button>
+            </div>
+            <div class="flex items-center gap-4">
+              <div class="flex -space-x-3">
+                <div
+                  class="w-9 h-9 rounded-full bg-gradient-to-br from-purple-400 to-pink-400 border-2 border-[#050e17]"
+                ></div>
+                <div
+                  class="w-9 h-9 rounded-full bg-gradient-to-br from-[#1452b1] to-[#347db6] border-2 border-[#050e17]"
+                ></div>
+                <div
+                  class="w-9 h-9 rounded-full bg-gradient-to-br from-[#487319] to-[#a9b75e] border-2 border-[#050e17]"
+                ></div>
+                <div
+                  class="w-9 h-9 rounded-full bg-gradient-to-br from-[#ffc00a] to-[#e69c09] border-2 border-[#050e17]"
+                ></div>
+                <div
+                  class="w-9 h-9 rounded-full bg-gradient-to-br from-red-400 to-pink-400 border-2 border-[#050e17] flex items-center justify-center text-xs font-semibold"
+                >
+                  +
+                </div>
+              </div>
+              <span class="text-sm text-gray-300" style="font-weight: 500"
+                >10,000+ Members Worldwide</span
+              >
+            </div>
+          </div>
+        </div>
+
+        <!-- Slider Dots -->
+        <div class="absolute left-1/2 bottom-40 -translate-x-1/2 flex gap-2">
+          <div class="slider-dot active w-5 h-2 rounded-full"></div>
+          <div class="slider-dot w-2 h-2 rounded-full bg-gray-600"></div>
+          <div class="slider-dot w-2 h-2 rounded-full bg-gray-600"></div>
+        </div>
+
+        <!-- Scroll Indicator -->
+        <div
+          class="absolute left-1/2 bottom-8 -translate-x-1/2 flex flex-col items-center gap-2"
+        >
+          <span
+            class="text-xs text-gray-400 uppercase tracking-widest"
+            style="font-weight: 400"
+            >Scroll to discover</span
+          >
+          <div
+            class="w-6 h-10 rounded-full border-2 border-gray-600 flex items-start justify-center pt-2"
+          >
+            <div
+              class="w-1.5 h-2 rounded-full animate-bounce"
+              style="background: #487319"
+            ></div>
+          </div>
+        </div>
+      </section>
+    </div>
+
+    <!-- Values Section - Overlapping Hero -->
+    <section class="relative z-10 -mt-20" style="background: #00040d">
+      <div class="pl-4 pr-4 sm:pl-6 sm:pr-6 lg:pl-20 lg:pr-8 pt-8 pb-16">
+        <div class="grid grid-cols-2 md:grid-cols-4 gap-4">
+          <div
+            class="rounded-xl p-5 flex items-start gap-4"
+            style="
+              background: rgba(5, 14, 23, 0.75);
+              border: 1px solid rgba(255, 255, 255, 0.12);
+              backdrop-filter: blur(20px);
+            "
+          >
+            <div
+              class="w-14 h-14 rounded-full flex items-center justify-center flex-shrink-0 border-2"
+              style="
+                background: rgba(20, 82, 177, 0.2);
+                border-color: rgba(20, 82, 177, 0.5);
+              "
+            >
+              <i class="fas fa-heartbeat text-2xl" style="color: #1452b1"></i>
+            </div>
+            <div>
+              <h3
+                class="text-sm mb-1"
+                style="font-weight: 700; text-transform: uppercase"
+              >
+                WELLNESS
+              </h3>
+              <p class="text-gray-400 text-xs" style="font-weight: 400">
+                Innovative frequency wellness technologies.
+              </p>
+            </div>
+          </div>
+          <div
+            class="rounded-xl p-5 flex items-start gap-4"
+            style="
+              background: rgba(5, 14, 23, 0.75);
+              border: 1px solid rgba(255, 255, 255, 0.12);
+              backdrop-filter: blur(20px);
+            "
+          >
+            <div
+              class="w-14 h-14 rounded-full flex items-center justify-center flex-shrink-0 border-2"
+              style="
+                background: rgba(72, 115, 25, 0.2);
+                border-color: rgba(72, 115, 25, 0.5);
+              "
+            >
+              <i class="fas fa-chart-line text-2xl" style="color: #487319"></i>
+            </div>
+            <div>
+              <h3
+                class="text-sm mb-1"
+                style="font-weight: 700; text-transform: uppercase"
+              >
+                WEALTH
+              </h3>
+              <p class="text-gray-400 text-xs" style="font-weight: 400">
+                Business opportunities designed for growth.
+              </p>
+            </div>
+          </div>
+          <div
+            class="rounded-xl p-5 flex items-start gap-4"
+            style="
+              background: rgba(5, 14, 23, 0.75);
+              border: 1px solid rgba(255, 255, 255, 0.12);
+              backdrop-filter: blur(20px);
+            "
+          >
+            <div
+              class="w-14 h-14 rounded-full flex items-center justify-center flex-shrink-0 border-2"
+              style="
+                background: rgba(20, 82, 177, 0.2);
+                border-color: rgba(20, 82, 177, 0.5);
+              "
+            >
+              <i class="fas fa-users text-2xl" style="color: #1452b1"></i>
+            </div>
+            <div>
+              <h3
+                class="text-sm mb-1"
+                style="font-weight: 700; text-transform: uppercase"
+              >
+                COMMUNITY
+              </h3>
+              <p class="text-gray-400 text-xs" style="font-weight: 400">
+                A supportive ecosystem built for success.
+              </p>
+            </div>
+          </div>
+          <div
+            class="rounded-xl p-5 flex items-start gap-4"
+            style="
+              background: rgba(5, 14, 23, 0.75);
+              border: 1px solid rgba(255, 255, 255, 0.12);
+              backdrop-filter: blur(20px);
+            "
+          >
+            <div
+              class="w-14 h-14 rounded-full flex items-center justify-center flex-shrink-0 border-2"
+              style="
+                background: rgba(72, 115, 25, 0.2);
+                border-color: rgba(72, 115, 25, 0.5);
+              "
+            >
+              <i
+                class="fas fa-person-walking text-2xl"
+                style="color: #487319"
+              ></i>
+            </div>
+            <div>
+              <h3
+                class="text-sm mb-1"
+                style="font-weight: 700; text-transform: uppercase"
+              >
+                FREEDOM
+              </h3>
+              <p class="text-gray-400 text-xs" style="font-weight: 400">
+                Live life on your own terms.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Sovereignty Section - Our Advocacy -->
+    <section class="py-24" style="background: #00040d">
+      <div class="pl-4 pr-4 sm:pl-6 sm:pr-6 lg:pl-20 lg:pr-8">
+        <p
+          class="text-xs mb-2 tracking-wider uppercase"
+          style="color: #1452b1; font-weight: 500"
+        >
+          OUR ADVOCACY
+        </p>
+        <div class="grid lg:grid-cols-2 gap-12 items-center">
+          <div>
+            <h2 class="text-3xl mb-4" style="font-weight: 600">
+              Drug-Free Frequency
+              <span style="color: #487319; font-weight: 600">Sovereignty</span>
+            </h2>
+            <p class="text-gray-400 mb-4 text-sm" style="font-weight: 400">
+              We believe health is not merely the absence of disease—
+            </p>
+            <p class="text-gray-400 mb-6 text-sm" style="font-weight: 400">
+              it is the coherence of energy.
+            </p>
+            <p class="text-gray-400 mb-8 text-sm" style="font-weight: 400">
+              Rich & Well provides a full-spectrum range of calibrated frequency
+              devices designed to support your body's natural wellness journey.
+            </p>
+            <div class="grid grid-cols-2 gap-3 mb-8">
+              <div class="flex items-center space-x-2">
+                <i
+                  class="fas fa-check-circle text-sm"
+                  style="color: #487319"
+                ></i>
+                <span class="text-sm" style="font-weight: 400"
+                  >Drug-Free Wellness</span
+                >
+              </div>
+              <div class="flex items-center space-x-2">
+                <i
+                  class="fas fa-check-circle text-sm"
+                  style="color: #487319"
+                ></i>
+                <span class="text-sm" style="font-weight: 400"
+                  >Frequency-Based Technology</span
+                >
+              </div>
+              <div class="flex items-center space-x-2">
+                <i
+                  class="fas fa-check-circle text-sm"
+                  style="color: #487319"
+                ></i>
+                <span class="text-sm" style="font-weight: 400"
+                  >Non-Invasive Solutions</span
+                >
+              </div>
+              <div class="flex items-center space-x-2">
+                <i
+                  class="fas fa-check-circle text-sm"
+                  style="color: #487319"
+                ></i>
+                <span class="text-sm" style="font-weight: 400"
+                  >Personal Empowerment</span
+                >
+              </div>
+            </div>
+            <button
+              class="btn-blue px-6 py-2.5 rounded-full text-sm flex items-center gap-3"
+              style="font-weight: 600"
+            >
+              Learn More About Us
+              <i class="fas fa-arrow-right"></i>
+            </button>
+          </div>
+          <div class="relative">
+            <div class="card-gradient rounded-xl p-2">
+              <img
+                src="images/ouradvocacysection.png"
+                alt="Frequency"
+                class="rounded-lg w-full"
+              />
+              <div class="absolute inset-0 flex items-center justify-center">
+                <div
+                  class="w-16 h-16 rounded-full bg-white/20 backdrop-blur-sm flex items-center justify-center cursor-pointer"
+                >
+                  <i class="fas fa-play text-2xl text-white ml-1"></i>
+                </div>
+              </div>
+              <div class="absolute bottom-4 right-4">
+                <img
+                  src="images/logo.png"
+                  alt="Rich & Well Logo"
+                  class="h-12 w-auto"
+                />
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Products Section -->
+    <section class="py-24" style="background: #00040d">
+      <div class="pl-4 pr-4 sm:pl-6 sm:pr-6 lg:pl-20 lg:pr-8">
+        <div class="text-center mb-12">
+          <p
+            class="text-xs mb-2 tracking-wider uppercase"
+            style="color: #1452b1; font-weight: 500"
+          >
+            OUR WELLNESS DEVICES
+          </p>
+          <h2 class="text-3xl" style="font-weight: 600">
+            Advanced Technology.
+            <span style="color: #487319; font-weight: 600">Natural</span>
+            Harmony.
+          </h2>
+        </div>
+        <div class="grid md:grid-cols-3 gap-6">
+          <div
+            class="rounded-2xl overflow-hidden border-2"
+            style="
+              background: rgba(5, 14, 23, 0.8);
+              border-color: #1452b1;
+              backdrop-filter: blur(20px);
+            "
+          >
+            <img
+              src="images/best_device.png"
+              alt="B.E.S.T. Device"
+              class="w-full"
+            />
+            <div class="p-6">
+              <h3 class="text-lg mb-3 text-center" style="font-weight: 600">
+                Bio-Energetic Synchronization Therapy (B.E.S.T.)
+              </h3>
+              <p
+                class="text-gray-400 text-sm mb-6 text-center"
+                style="font-weight: 400"
+              >
+                Advanced frequency synchronization technology designed to
+                support wellness and energetic balance.
+              </p>
+              <div class="flex justify-center">
+                <button
+                  class="btn-blue px-8 py-2.5 rounded-full text-sm flex items-center gap-2"
+                  style="font-weight: 600"
+                >
+                  Learn More <i class="fas fa-arrow-right"></i>
+                </button>
+              </div>
+            </div>
+          </div>
+          <div
+            class="rounded-2xl overflow-hidden border-2"
+            style="
+              background: rgba(5, 14, 23, 0.8);
+              border-color: #487319;
+              backdrop-filter: blur(20px);
+            "
+          >
+            <img
+              src="https://coresg-normal.trae.ai/api/ide/v1/text_to_image?prompt=round%20wellness%20device%20with%20green%20glow%2C%20tao%20hertz%20rotating%20wave%2C%20high%20quality%20product%20photo&image_size=square_hd"
+              alt="Terahertz Device"
+              class="w-full"
+            />
+            <div class="p-6">
+              <h3 class="text-lg mb-3 text-center" style="font-weight: 600">
+                Terahertz Rotating Magnetic Wave
+              </h3>
+              <p
+                class="text-gray-400 text-sm mb-6 text-center"
+                style="font-weight: 400"
+              >
+                Revolutionary 4-in-1 wellness technology for energetic harmony
+                and natural balance.
+              </p>
+              <div class="flex justify-center">
+                <button
+                  class="btn-primary px-8 py-2.5 rounded-full text-sm flex items-center gap-2"
+                  style="font-weight: 600"
+                >
+                  Learn More <i class="fas fa-arrow-right"></i>
+                </button>
+              </div>
+            </div>
+          </div>
+          <div
+            class="rounded-2xl overflow-hidden border-2"
+            style="
+              background: rgba(5, 14, 23, 0.8);
+              border-color: #1452b1;
+              backdrop-filter: blur(20px);
+            "
+          >
+            <img
+              src="https://coresg-normal.trae.ai/api/ide/v1/text_to_image?prompt=complete%20frequency%20wellness%20device%20collection%2C%20multiple%20devices%2C%20blue%20and%20black%20design%2C%20high%20quality%20product%20photo&image_size=square_hd"
+              alt="Frequency Collection"
+              class="w-full"
+            />
+            <div class="p-6">
+              <h3 class="text-lg mb-3 text-center" style="font-weight: 600">
+                Frequency Wellness Collection
+              </h3>
+              <p
+                class="text-gray-400 text-sm mb-6 text-center"
+                style="font-weight: 400"
+              >
+                Explore our complete ecosystem of frequency-based wellness
+                devices and solutions.
+              </p>
+              <div class="flex justify-center">
+                <button
+                  class="btn-blue px-8 py-2.5 rounded-full text-sm flex items-center gap-2"
+                  style="font-weight: 600"
+                >
+                  View All Devices <i class="fas fa-arrow-right"></i>
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Ecosystem Section -->
+    <section class="py-24" style="background: #00040d">
+      <div class="pl-4 pr-4 sm:pl-6 sm:pr-6 lg:pl-20 lg:pr-8">
+        <div class="grid lg:grid-cols-3 gap-10 items-center">
+          <div>
+            <p
+              class="text-xs mb-2 tracking-wider uppercase"
+              style="color: #1452b1; font-weight: 500"
+            >
+              MORE THAN WELLNESS
+            </p>
+            <h2 class="text-3xl mb-4" style="font-weight: 600">
+              A Complete
+              <span style="color: #487319; font-weight: 600">Economic</span>
+              Ecosystem
+            </h2>
+            <p class="text-gray-300 mb-6 text-sm" style="font-weight: 400">
+              Build a thriving business while promoting wellness and empowering
+              lives around you.
+            </p>
+            <div class="flex flex-wrap gap-3">
+              <button
+                class="btn-primary px-6 py-2.5 rounded-full text-sm flex items-center gap-2"
+                style="font-weight: 600"
+              >
+                Become a Distributor <i class="fas fa-arrow-right"></i>
+              </button>
+              <button
+                class="px-6 py-2.5 rounded-full text-sm border border-gray-600 text-gray-300 hover:border-white hover:text-white transition"
+                style="font-weight: 500"
+              >
+                View Compensation Plan
+              </button>
+            </div>
+          </div>
+          <div class="lg:col-span-2">
+            <div class="grid grid-cols-1 md:grid-cols-5 gap-4">
+              <div
+                class="text-center p-6 rounded-xl"
+                style="
+                  background: rgba(5, 14, 23, 0.6);
+                  border: 1px solid rgba(20, 82, 177, 0.3);
+                "
+              >
+                <div
+                  class="w-12 h-12 mx-auto mb-3 rounded-full flex items-center justify-center"
+                  style="background: rgba(20, 82, 177, 0.2)"
+                >
+                  <i class="fas fa-users text-2xl" style="color: #347db6"></i>
+                </div>
+                <h3 class="text-sm font-bold mb-2" style="font-weight: 600">
+                  DIRECT REFERRALS
+                </h3>
+                <p class="text-gray-400 text-xs" style="font-weight: 400">
+                  Earn from every direct referral.
+                </p>
+              </div>
+              <div
+                class="text-center p-6 rounded-xl"
+                style="
+                  background: rgba(5, 14, 23, 0.6);
+                  border: 1px solid rgba(20, 82, 177, 0.3);
+                "
+              >
+                <div
+                  class="w-12 h-12 mx-auto mb-3 rounded-full flex items-center justify-center"
+                  style="background: rgba(20, 82, 177, 0.2)"
+                >
+                  <i class="fas fa-users text-2xl" style="color: #347db6"></i>
+                </div>
+                <h3 class="text-sm font-bold mb-2" style="font-weight: 600">
+                  TEAM BUILDING
+                </h3>
+                <p class="text-gray-400 text-xs" style="font-weight: 400">
+                  Build your team and multiply your income.
+                </p>
+              </div>
+              <div
+                class="text-center p-6 rounded-xl"
+                style="
+                  background: rgba(5, 14, 23, 0.6);
+                  border: 1px solid rgba(20, 82, 177, 0.3);
+                "
+              >
+                <div
+                  class="w-12 h-12 mx-auto mb-3 rounded-full flex items-center justify-center"
+                  style="background: rgba(20, 82, 177, 0.2)"
+                >
+                  <i
+                    class="fas fa-shopping-cart text-2xl"
+                    style="color: #347db6"
+                  ></i>
+                </div>
+                <h3 class="text-sm font-bold mb-2" style="font-weight: 600">
+                  E-COMMERCE RETAILING
+                </h3>
+                <p class="text-gray-400 text-xs" style="font-weight: 400">
+                  Member-only dropshipping opportunity.
+                </p>
+              </div>
+              <div
+                class="text-center p-6 rounded-xl"
+                style="
+                  background: rgba(5, 14, 23, 0.6);
+                  border: 1px solid rgba(72, 115, 25, 0.3);
+                "
+              >
+                <div
+                  class="w-12 h-12 mx-auto mb-3 rounded-full flex items-center justify-center"
+                  style="background: rgba(72, 115, 25, 0.2)"
+                >
+                  <i class="fas fa-star text-2xl" style="color: #a9b75e"></i>
+                </div>
+                <h3 class="text-sm font-bold mb-2" style="font-weight: 600">
+                  LEADERSHIP BONUSES
+                </h3>
+                <p class="text-gray-400 text-xs" style="font-weight: 400">
+                  Achieve ranks and unlock higher rewards.
+                </p>
+              </div>
+              <div
+                class="text-center p-6 rounded-xl"
+                style="
+                  background: rgba(5, 14, 23, 0.6);
+                  border: 1px solid rgba(255, 192, 10, 0.3);
+                "
+              >
+                <div
+                  class="w-12 h-12 mx-auto mb-3 rounded-full flex items-center justify-center"
+                  style="background: rgba(255, 192, 10, 0.2)"
+                >
+                  <i class="fas fa-coins text-2xl" style="color: #ffc00a"></i>
+                </div>
+                <h3 class="text-sm font-bold mb-2" style="font-weight: 600">
+                  PASSIVE INCOME OPPORTUNITIES
+                </h3>
+                <p class="text-gray-400 text-xs" style="font-weight: 400">
+                  Long-term income streams for financial freedom.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Steps Section -->
+    <section class="py-24" style="background: #00040d">
+      <div class="pl-4 pr-4 sm:pl-6 sm:pr-6 lg:pl-20 lg:pr-8">
+        <div class="mb-12">
+          <p
+            class="text-xs mb-2 tracking-wider uppercase"
+            style="color: #1452b1; font-weight: 500"
+          >
+            HOW IT WORKS
+          </p>
+          <h2 class="text-3xl" style="font-weight: 600">
+            Simple
+            <span style="color: #487319; font-weight: 600">Steps.</span>
+            Powerful Results.
+          </h2>
+        </div>
+        <div class="grid lg:grid-cols-2 gap-12 items-start">
+          <div class="relative w-full">
+            <div class="flex flex-col md:flex-row gap-8 items-start">
+              <div class="text-left w-full md:w-auto">
+                <div
+                  class="w-10 h-10 mb-4 rounded-full bg-gradient-to-r from-[#1452b1] to-[#347db6] flex items-center justify-center font-bold"
+                  style="color: #050e17; font-weight: 700"
+                >
+                  01
+                </div>
+                <h3
+                  class="mb-2 text-sm"
+                  style="font-weight: 600; text-transform: uppercase"
+                >
+                  JOIN RICH & WELL
+                </h3>
+                <p class="text-gray-400 text-sm" style="font-weight: 400">
+                  Activate your Bronze Membership and get started.
+                </p>
+              </div>
+              <div
+                class="flex items-center justify-center flex-shrink-0 hidden md:flex"
+              >
+                <i
+                  class="fas fa-chevron-right text-sm"
+                  style="color: #487319"
+                ></i>
+              </div>
+              <div class="text-left w-full md:w-auto">
+                <div
+                  class="w-10 h-10 mb-4 rounded-full bg-gradient-to-r from-[#487319] to-[#a9b75e] flex items-center justify-center font-bold"
+                  style="color: #050e17; font-weight: 700"
+                >
+                  02
+                </div>
+                <h3
+                  class="mb-2 text-sm"
+                  style="font-weight: 600; text-transform: uppercase"
+                >
+                  SHARE THE ADVOCACY
+                </h3>
+                <p class="text-gray-400 text-sm" style="font-weight: 400">
+                  Introduce others to the vision and build your team.
+                </p>
+              </div>
+              <div
+                class="flex items-center justify-center flex-shrink-0 hidden md:flex"
+              >
+                <i
+                  class="fas fa-chevron-right text-sm"
+                  style="color: #487319"
+                ></i>
+              </div>
+              <div class="text-left w-full md:w-auto">
+                <div
+                  class="w-10 h-10 mb-4 rounded-full bg-gradient-to-r from-[#1452b1] to-[#347db6] flex items-center justify-center font-bold"
+                  style="color: #050e17; font-weight: 700"
+                >
+                  03
+                </div>
+                <h3
+                  class="mb-2 text-sm"
+                  style="font-weight: 600; text-transform: uppercase"
+                >
+                  GROW & EARN
+                </h3>
+                <p class="text-gray-400 text-sm" style="font-weight: 400">
+                  Unlock rewards, bonuses, and long-term income opportunities.
+                </p>
+              </div>
+            </div>
+          </div>
+          <div
+            class="rounded-xl p-6"
+            style="
+              background: rgba(5, 14, 23, 0.6);
+              border: 1px solid rgba(255, 255, 255, 0.1);
+            "
+          >
+            <div class="grid grid-cols-2 gap-6">
+              <div class="flex items-center gap-4">
+                <div
+                  class="w-12 h-12 rounded-full flex items-center justify-center"
+                  style="background: rgba(20, 82, 177, 0.2)"
+                >
+                  <i class="fas fa-users text-2xl" style="color: #347db6"></i>
+                </div>
+                <div>
+                  <div class="text-2xl font-bold" style="color: #347db6">
+                    10,000+
+                  </div>
+                  <div
+                    class="text-xs font-semibold text-white"
+                    style="text-transform: uppercase; font-weight: 600"
+                  >
+                    Members
+                  </div>
+                  <div class="text-xs text-gray-400" style="font-weight: 400">
+                    Worldwide and growing
+                  </div>
+                </div>
+              </div>
+              <div class="flex items-center gap-4">
+                <div
+                  class="w-12 h-12 rounded-full flex items-center justify-center"
+                  style="background: rgba(72, 115, 25, 0.2)"
+                >
+                  <i
+                    class="fas fa-sack-dollar text-2xl"
+                    style="color: #a9b75e"
+                  ></i>
+                </div>
+                <div>
+                  <div class="text-2xl font-bold" style="color: #a9b75e">
+                    50+
+                  </div>
+                  <div
+                    class="text-xs font-semibold text-white"
+                    style="text-transform: uppercase; font-weight: 600"
+                  >
+                    Products
+                  </div>
+                  <div class="text-xs text-gray-400" style="font-weight: 400">
+                    Wellness solutions
+                  </div>
+                </div>
+              </div>
+              <div class="flex items-center gap-4">
+                <div
+                  class="w-12 h-12 rounded-full flex items-center justify-center"
+                  style="background: rgba(20, 82, 177, 0.2)"
+                >
+                  <i class="fas fa-globe text-2xl" style="color: #347db6"></i>
+                </div>
+                <div>
+                  <div class="text-2xl font-bold" style="color: #347db6">
+                    20+
+                  </div>
+                  <div
+                    class="text-xs font-semibold text-white"
+                    style="text-transform: uppercase; font-weight: 600"
+                  >
+                    Income Streams
+                  </div>
+                  <div class="text-xs text-gray-400" style="font-weight: 400">
+                    Multiple ways to earn
+                  </div>
+                </div>
+              </div>
+              <div class="flex items-center gap-4">
+                <div
+                  class="w-12 h-12 rounded-full flex items-center justify-center"
+                  style="background: rgba(255, 192, 10, 0.2)"
+                >
+                  <i class="fas fa-heart text-2xl" style="color: #ffc00a"></i>
+                </div>
+                <div>
+                  <div class="text-2xl font-bold" style="color: #ffc00a">
+                    100%
+                  </div>
+                  <div
+                    class="text-xs font-semibold text-white"
+                    style="text-transform: uppercase; font-weight: 600"
+                  >
+                    Support
+                  </div>
+                  <div class="text-xs text-gray-400" style="font-weight: 400">
+                    We are with you all the way
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="py-24" style="background: #00040d">
+      <div class="pl-4 pr-4 sm:pl-6 sm:pr-6 lg:pl-20 lg:pr-8">
+        <div class="text-center mb-12">
+          <p
+            class="text-xs mb-2 tracking-wider uppercase"
+            style="color: #1452b1; font-weight: 500"
+          >
+            WHAT MEMBERS ARE SAYING
+          </p>
+          <h2 class="text-3xl" style="font-weight: 600">
+            Real
+            <span style="color: #487319; font-weight: 600">People.</span>
+            Real Results.
+          </h2>
+        </div>
+        <div class="px-16">
+          <div class="grid grid-cols-3 gap-6">
+            <!-- Card 1 -->
+            <div>
+              <div
+                class="rounded-xl p-6"
+                style="
+                  background: rgba(5, 14, 23, 0.6);
+                  border: 1px solid rgba(255, 255, 255, 0.1);
+                "
+              >
+                <div class="flex mb-4 gap-1">
+                  <i class="fas fa-star text-sm" style="color: #ffc00a"></i>
+                  <i class="fas fa-star text-sm" style="color: #ffc00a"></i>
+                  <i class="fas fa-star text-sm" style="color: #ffc00a"></i>
+                  <i class="fas fa-star text-sm" style="color: #ffc00a"></i>
+                  <i class="fas fa-star text-sm" style="color: #ffc00a"></i>
+                </div>
+                <p class="text-gray-400 text-sm mb-4" style="font-weight: 400">
+                  "Rich & Well introduced me to a completely different way of
+                  thinking about wellness and business."
+                </p>
+                <div class="flex items-center space-x-3">
+                  <div class="w-10 h-10 rounded-full overflow-hidden">
+                    <img
+                      src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=100&h=100&crop=faces"
+                      class="w-full h-full object-cover"
+                      alt="Adeola M."
+                    />
+                  </div>
+                  <div>
+                    <div class="text-sm" style="font-weight: 600">
+                      Adeola M.
+                    </div>
+                    <div class="text-xs text-gray-500" style="font-weight: 400">
+                      Wellness Advocate
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <!-- Card 2 -->
+            <div>
+              <div
+                class="rounded-xl p-6"
+                style="
+                  background: rgba(5, 14, 23, 0.6);
+                  border: 1px solid rgba(255, 255, 255, 0.1);
+                "
+              >
+                <div class="flex mb-4 gap-1">
+                  <i class="fas fa-star text-sm" style="color: #ffc00a"></i>
+                  <i class="fas fa-star text-sm" style="color: #ffc00a"></i>
+                  <i class="fas fa-star text-sm" style="color: #ffc00a"></i>
+                  <i class="fas fa-star text-sm" style="color: #ffc00a"></i>
+                  <i class="fas fa-star text-sm" style="color: #ffc00a"></i>
+                </div>
+                <p class="text-gray-400 text-sm mb-4" style="font-weight: 400">
+                  "The compensation structure is simple, transparent and very
+                  rewarding."
+                </p>
+                <div class="flex items-center space-x-3">
+                  <div class="w-10 h-10 rounded-full overflow-hidden">
+                    <img
+                      src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=100&h=100&crop=faces"
+                      class="w-full h-full object-cover"
+                      alt="Chinedu K."
+                    />
+                  </div>
+                  <div>
+                    <div class="text-sm" style="font-weight: 600">
+                      Chinedu K.
+                    </div>
+                    <div class="text-xs text-gray-500" style="font-weight: 400">
+                      Entrepreneur
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <!-- Card 3 -->
+            <div>
+              <div
+                class="rounded-xl p-6"
+                style="
+                  background: rgba(5, 14, 23, 0.6);
+                  border: 1px solid rgba(255, 255, 255, 0.1);
+                "
+              >
+                <div class="flex mb-4 gap-1">
+                  <i class="fas fa-star text-sm" style="color: #ffc00a"></i>
+                  <i class="fas fa-star text-sm" style="color: #ffc00a"></i>
+                  <i class="fas fa-star text-sm" style="color: #ffc00a"></i>
+                  <i class="fas fa-star text-sm" style="color: #ffc00a"></i>
+                  <i class="fas fa-star text-sm" style="color: #ffc00a"></i>
+                </div>
+                <p class="text-gray-400 text-sm mb-4" style="font-weight: 400">
+                  "I love the products, the community and the support system."
+                </p>
+                <div class="flex items-center space-x-3">
+                  <div class="w-10 h-10 rounded-full overflow-hidden">
+                    <img
+                      src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=100&h=100&crop=faces"
+                      class="w-full h-full object-cover"
+                      alt="Blessing A."
+                    />
+                  </div>
+                  <div>
+                    <div class="text-sm" style="font-weight: 600">
+                      Blessing A.
+                    </div>
+                    <div class="text-xs text-gray-500" style="font-weight: 400">
+                      Community Leader
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="py-24" style="background: #00040d">
+      <div class="pl-4 pr-4 sm:pl-6 sm:pr-6 lg:pl-20 lg:pr-8">
+        <div
+          class="card-gradient rounded-2xl p-12 relative overflow-hidden"
+          style="
+            background-image: url(&quot;images/24000.png&quot;);
+            background-size: cover;
+            background-position: center;
+          "
+        >
+          <div
+            class="absolute inset-0"
+            style="background: rgba(0, 4, 13, 0.7)"
+          ></div>
+          <div class="relative z-10 max-w-xl">
+            <h2 class="text-3xl font-bold mb-4" style="font-weight: 700">
+              What Is Your <span style="color: #ffc00a">₦24,000</span> Doing
+              Today?
+            </h2>
+            <p class="text-gray-400 mb-8" style="font-weight: 400">
+              Sitting in your wallet? Or helping create opportunities for your
+              future? Join Rich & Well today and start building the life you
+              deserve.
+            </p>
+            <div class="flex flex-wrap gap-4">
+              <button
+                class="btn-primary px-8 py-3 rounded-lg text-sm flex items-center gap-2"
+                style="font-weight: 500; color: #050e17"
+              >
+                Become A Member <i class="fas fa-arrow-right"></i>
+              </button>
+              <button
+                class="px-8 py-3 rounded-lg text-sm"
+                style="
+                  background: linear-gradient(90deg, #ffc00a 0%, #e69c09 100%);
+                  color: #050e17;
+                  font-weight: 500;
+                "
+              >
+                Speak to a Consultant
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="py-24" style="background: #00040d">
+      <div class="pl-4 pr-4 sm:pl-6 sm:pr-6 lg:pl-20 lg:pr-8">
+        <div class="text-center mb-12">
+          <p
+            class="text-xs font-bold mb-2 tracking-wider uppercase"
+            style="color: #1452b1"
+          >
+            FREQUENTLY ASKED QUESTIONS
+          </p>
+        </div>
+        <div class="grid lg:grid-cols-3 gap-8">
+          <!-- FAQ Accordions -->
+          <div class="lg:col-span-2">
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+              <!-- FAQ Item 1 -->
+              <div>
+                <button
+                  class="faq-accordion w-full flex items-center justify-between rounded-lg p-3 text-left"
+                  style="
+                    background: rgba(5, 14, 23, 0.6);
+                    border: 1px solid rgba(20, 82, 177, 0.2);
+                  "
+                >
+                  <h3 class="text-sm" style="font-weight: 600; color: white">
+                    What is Rich & Well?
+                  </h3>
+                  <i class="fas fa-plus text-sm" style="color: #1452b1"></i>
+                </button>
+                <div
+                  class="faq-panel overflow-hidden max-h-0 transition-all duration-300 ease-in-out"
+                >
+                  <p class="text-gray-400 text-sm p-3" style="font-weight: 400">
+                    Rich & Well is a wellness and business platform that
+                    combines frequency-based wellness technology with income
+                    opportunities.
+                  </p>
+                </div>
+              </div>
+              <!-- FAQ Item 2 -->
+              <div>
+                <button
+                  class="faq-accordion w-full flex items-center justify-between rounded-lg p-3 text-left"
+                  style="
+                    background: rgba(5, 14, 23, 0.6);
+                    border: 1px solid rgba(20, 82, 177, 0.2);
+                  "
+                >
+                  <h3 class="text-sm" style="font-weight: 600; color: white">
+                    How do distributors earn?
+                  </h3>
+                  <i class="fas fa-plus text-sm" style="color: #1452b1"></i>
+                </button>
+                <div
+                  class="faq-panel overflow-hidden max-h-0 transition-all duration-300 ease-in-out"
+                >
+                  <p class="text-gray-400 text-sm p-3" style="font-weight: 400">
+                    Distributors earn through direct referrals, team building
+                    bonuses, e-commerce retailing, leadership bonuses, and
+                    passive income opportunities.
+                  </p>
+                </div>
+              </div>
+              <!-- FAQ Item 3 -->
+              <div>
+                <button
+                  class="faq-accordion w-full flex items-center justify-between rounded-lg p-3 text-left"
+                  style="
+                    background: rgba(5, 14, 23, 0.6);
+                    border: 1px solid rgba(20, 82, 177, 0.2);
+                  "
+                >
+                  <h3 class="text-sm" style="font-weight: 600; color: white">
+                    What products do you offer?
+                  </h3>
+                  <i class="fas fa-plus text-sm" style="color: #1452b1"></i>
+                </button>
+                <div
+                  class="faq-panel overflow-hidden max-h-0 transition-all duration-300 ease-in-out"
+                >
+                  <p class="text-gray-400 text-sm p-3" style="font-weight: 400">
+                    We offer a range of frequency wellness devices including
+                    B.E.S.T., TaoHertz, and our complete Frequency Collection.
+                  </p>
+                </div>
+              </div>
+              <!-- FAQ Item 4 -->
+              <div>
+                <button
+                  class="faq-accordion w-full flex items-center justify-between rounded-lg p-3 text-left"
+                  style="
+                    background: rgba(5, 14, 23, 0.6);
+                    border: 1px solid rgba(20, 82, 177, 0.2);
+                  "
+                >
+                  <h3 class="text-sm" style="font-weight: 600; color: white">
+                    Do I need experience?
+                  </h3>
+                  <i class="fas fa-plus text-sm" style="color: #1452b1"></i>
+                </button>
+                <div
+                  class="faq-panel overflow-hidden max-h-0 transition-all duration-300 ease-in-out"
+                >
+                  <p class="text-gray-400 text-sm p-3" style="font-weight: 400">
+                    No experience is required! We provide comprehensive training
+                    and support to help you succeed.
+                  </p>
+                </div>
+              </div>
+              <!-- FAQ Item 5 -->
+              <div>
+                <button
+                  class="faq-accordion w-full flex items-center justify-between rounded-lg p-3 text-left"
+                  style="
+                    background: rgba(5, 14, 23, 0.6);
+                    border: 1px solid rgba(20, 82, 177, 0.2);
+                  "
+                >
+                  <h3 class="text-sm" style="font-weight: 600; color: white">
+                    How do I become a member?
+                  </h3>
+                  <i class="fas fa-plus text-sm" style="color: #1452b1"></i>
+                </button>
+                <div
+                  class="faq-panel overflow-hidden max-h-0 transition-all duration-300 ease-in-out"
+                >
+                  <p class="text-gray-400 text-sm p-3" style="font-weight: 400">
+                    Simply click "Become A Member" above or contact us to get
+                    started with your membership.
+                  </p>
+                </div>
+              </div>
+              <!-- FAQ Item 6 -->
+              <div>
+                <button
+                  class="faq-accordion w-full flex items-center justify-between rounded-lg p-3 text-left"
+                  style="
+                    background: rgba(5, 14, 23, 0.6);
+                    border: 1px solid rgba(20, 82, 177, 0.2);
+                  "
+                >
+                  <h3 class="text-sm" style="font-weight: 600; color: white">
+                    How do I get started?
+                  </h3>
+                  <i class="fas fa-plus text-sm" style="color: #1452b1"></i>
+                </button>
+                <div
+                  class="faq-panel overflow-hidden max-h-0 transition-all duration-300 ease-in-out"
+                >
+                  <p class="text-gray-400 text-sm p-3" style="font-weight: 400">
+                    Sign up as a member, activate your account, and begin
+                    sharing the vision with others to start earning.
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Legal Disclaimer -->
+          <div class="lg:col-span-1">
+            <div class="card-gradient rounded-xl p-6">
+              <h4
+                class="text-xs font-bold mb-3 tracking-wider uppercase"
+                style="color: #1452b1; font-weight: 700"
+              >
+                LEGAL DISCLAIMER
+              </h4>
+              <p
+                class="text-gray-400 text-xs leading-relaxed"
+                style="font-weight: 400"
+              >
+                <i class="fas fa-shield-alt mr-2" style="color: #1452b1"></i>
+                Rich & Well wellness devices are wellness-support tools and are
+                not intended to diagnose, treat, cure, or prevent any disease.
+                <br /><br />
+                Individuals should consult qualified healthcare professionals
+                regarding medical concerns.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <script>
+      // FAQ Accordion functionality
+      document.querySelectorAll(".faq-accordion").forEach((accordion) => {
+        accordion.addEventListener("click", function () {
+          this.classList.toggle("active");
+          const panel = this.nextElementSibling;
+
+          if (panel.style.maxHeight) {
+            panel.style.maxHeight = null;
+            this.querySelector("i").classList.remove("fa-minus");
+            this.querySelector("i").classList.add("fa-plus");
+          } else {
+            panel.style.maxHeight = panel.scrollHeight + "px";
+            this.querySelector("i").classList.remove("fa-plus");
+            this.querySelector("i").classList.add("fa-minus");
+          }
+        });
+      });
+    </script>
+
+    <!-- Footer -->
+    <footer
+      class="py-12 border-t relative overflow-hidden"
+      style="background: #00040d; border-color: rgba(255, 255, 255, 0.12)"
+    >
+      <!-- Background wave overlay -->
+      <div class="absolute inset-0 opacity-30">
+        <img
+          src="images/footer-waves.png"
+          alt=""
+          class="w-full h-full object-cover"
+        />
+      </div>
+
+      <div class="pl-4 pr-4 sm:pl-6 sm:pr-6 lg:pl-20 lg:pr-8 relative z-10">
+        <!-- Top footer -->
+        <div class="grid grid-cols-1 lg:grid-cols-6 gap-8 mb-16">
+          <!-- Logo & tagline -->
+          <div class="lg:col-span-2">
+            <div class="flex items-center space-x-2 mb-6">
+              <img
+                src="images/logo.png"
+                alt="Rich & Well Logo"
+                class="h-20 w-auto"
+              />
+            </div>
+            <p
+              class="text-gray-400 text-sm mb-6 max-w-xs"
+              style="font-weight: 400"
+            >
+              Empowering wellness through innovative frequency technologies and
+              life-changing opportunities.
+            </p>
+            <div class="flex space-x-3">
+              <div
+                class="w-10 h-10 rounded-full flex items-center justify-center hover:bg-gray-800 transition cursor-pointer"
+                style="background: rgba(52, 60, 30, 0.5)"
+              >
+                <i class="fab fa-facebook text-sm" style="color: #a9b75e"></i>
+              </div>
+              <div
+                class="w-10 h-10 rounded-full flex items-center justify-center hover:bg-gray-800 transition cursor-pointer"
+                style="background: rgba(52, 60, 30, 0.5)"
+              >
+                <i class="fab fa-instagram text-sm" style="color: #a9b75e"></i>
+              </div>
+              <div
+                class="w-10 h-10 rounded-full flex items-center justify-center hover:bg-gray-800 transition cursor-pointer"
+                style="background: rgba(52, 60, 30, 0.5)"
+              >
+                <i class="fab fa-tiktok text-sm" style="color: #a9b75e"></i>
+              </div>
+              <div
+                class="w-10 h-10 rounded-full flex items-center justify-center hover:bg-gray-800 transition cursor-pointer"
+                style="background: rgba(52, 60, 30, 0.5)"
+              >
+                <i class="fab fa-youtube text-sm" style="color: #a9b75e"></i>
+              </div>
+              <div
+                class="w-10 h-10 rounded-full flex items-center justify-center hover:bg-gray-800 transition cursor-pointer"
+                style="background: rgba(52, 60, 30, 0.5)"
+              >
+                <i class="fas fa-search text-sm" style="color: #a9b75e"></i>
+              </div>
+              <div
+                class="w-10 h-10 rounded-full flex items-center justify-center hover:bg-gray-800 transition cursor-pointer"
+                style="background: rgba(52, 60, 30, 0.5)"
+              >
+                <i
+                  class="fab fa-linkedin-in text-sm"
+                  style="color: #a9b75e"
+                ></i>
+              </div>
+            </div>
+          </div>
+
+          <!-- Company -->
+          <div>
+            <div class="flex items-center gap-2 mb-4">
+              <div class="w-8 h-[2px]" style="background: #1452b1"></div>
+              <h4
+                class="text-xs tracking-wider uppercase"
+                style="color: white; font-weight: 600"
+              >
+                Company
+              </h4>
+            </div>
+            <ul class="space-y-2 text-sm text-gray-400">
+              <li>
+                <a
+                  href="#"
+                  class="hover:text-white transition"
+                  style="font-weight: 400"
+                  >About Us</a
+                >
+              </li>
+              <li>
+                <a
+                  href="#"
+                  class="hover:text-white transition"
+                  style="font-weight: 400"
+                  >Our Mission</a
+                >
+              </li>
+              <li>
+                <a
+                  href="#"
+                  class="hover:text-white transition"
+                  style="font-weight: 400"
+                  >Leadership</a
+                >
+              </li>
+              <li>
+                <a
+                  href="#"
+                  class="hover:text-white transition"
+                  style="font-weight: 400"
+                  >Success Stories</a
+                >
+              </li>
+              <li>
+                <a
+                  href="#"
+                  class="hover:text-white transition"
+                  style="font-weight: 400"
+                  >News & Blog</a
+                >
+              </li>
+              <li>
+                <a
+                  href="#"
+                  class="hover:text-white transition"
+                  style="font-weight: 400"
+                  >Contact Us</a
+                >
+              </li>
+            </ul>
+          </div>
+
+          <!-- Wellness Devices -->
+          <div>
+            <div class="flex items-center gap-2 mb-4">
+              <div class="w-8 h-[2px]" style="background: #487319"></div>
+              <h4
+                class="text-xs tracking-wider uppercase"
+                style="color: white; font-weight: 600"
+              >
+                Wellness Devices
+              </h4>
+            </div>
+            <ul class="space-y-2 text-sm text-gray-400">
+              <li>
+                <a
+                  href="#"
+                  class="hover:text-white transition"
+                  style="font-weight: 400"
+                  >B.E.S.T. Therapy</a
+                >
+              </li>
+              <li>
+                <a
+                  href="#"
+                  class="hover:text-white transition"
+                  style="font-weight: 400"
+                  >Terahertz Wave</a
+                >
+              </li>
+              <li>
+                <a
+                  href="#"
+                  class="hover:text-white transition"
+                  style="font-weight: 400"
+                  >Frequency Collection</a
+                >
+              </li>
+              <li>
+                <a
+                  href="#"
+                  class="hover:text-white transition"
+                  style="font-weight: 400"
+                  >Accessories</a
+                >
+              </li>
+              <li>
+                <a
+                  href="#"
+                  class="hover:text-white transition"
+                  style="font-weight: 400"
+                  >Wellness Solutions</a
+                >
+              </li>
+            </ul>
+          </div>
+
+          <!-- Opportunity -->
+          <div>
+            <div class="flex items-center gap-2 mb-4">
+              <div class="w-8 h-[2px]" style="background: #ffc00a"></div>
+              <h4
+                class="text-xs tracking-wider uppercase"
+                style="color: white; font-weight: 600"
+              >
+                Opportunity
+              </h4>
+            </div>
+            <ul class="space-y-2 text-sm text-gray-400">
+              <li>
+                <a
+                  href="#"
+                  class="hover:text-white transition"
+                  style="font-weight: 400"
+                  >Why Rich & Well</a
+                >
+              </li>
+              <li>
+                <a
+                  href="#"
+                  class="hover:text-white transition"
+                  style="font-weight: 400"
+                  >Compensation Plan</a
+                >
+              </li>
+              <li>
+                <a
+                  href="#"
+                  class="hover:text-white transition"
+                  style="font-weight: 400"
+                  >Become A Distributor</a
+                >
+              </li>
+              <li>
+                <a
+                  href="#"
+                  class="hover:text-white transition"
+                  style="font-weight: 400"
+                  >Testimonials</a
+                >
+              </li>
+              <li>
+                <a
+                  href="#"
+                  class="hover:text-white transition"
+                  style="font-weight: 400"
+                  >FAQs</a
+                >
+              </li>
+            </ul>
+          </div>
+
+          <!-- Resources -->
+          <div>
+            <div class="flex items-center gap-2 mb-4">
+              <div class="w-8 h-[2px]" style="background: #1452b1"></div>
+              <h4
+                class="text-xs tracking-wider uppercase"
+                style="color: white; font-weight: 600"
+              >
+                Resources
+              </h4>
+            </div>
+            <ul class="space-y-2 text-sm text-gray-400">
+              <li>
+                <a
+                  href="#"
+                  class="hover:text-white transition"
+                  style="font-weight: 400"
+                  >Support Center</a
+                >
+              </li>
+              <li>
+                <a
+                  href="#"
+                  class="hover:text-white transition"
+                  style="font-weight: 400"
+                  >Shipping Policy</a
+                >
+              </li>
+              <li>
+                <a
+                  href="#"
+                  class="hover:text-white transition"
+                  style="font-weight: 400"
+                  >Returns & Refunds</a
+                >
+              </li>
+              <li>
+                <a
+                  href="#"
+                  class="hover:text-white transition"
+                  style="font-weight: 400"
+                  >Terms of Use</a
+                >
+              </li>
+              <li>
+                <a
+                  href="#"
+                  class="hover:text-white transition"
+                  style="font-weight: 400"
+                  >Privacy Policy</a
+                >
+              </li>
+              <li>
+                <a
+                  href="#"
+                  class="hover:text-white transition"
+                  style="font-weight: 400"
+                  >Legal Disclaimer</a
+                >
+              </li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- Middle section -->
+        <div class="text-center mb-12">
+          <div class="flex justify-center gap-12 mb-6">
+            <div class="text-center">
+              <i class="fas fa-heartbeat text-2xl" style="color: #1452b1"></i>
+              <p class="text-xs mt-2" style="color: #1452b1; font-weight: 600">
+                WELLNESS
+              </p>
+            </div>
+            <div class="text-center">
+              <i class="fas fa-chart-line text-2xl" style="color: #487319"></i>
+              <p class="text-xs mt-2" style="color: #487319; font-weight: 600">
+                WEALTH
+              </p>
+            </div>
+            <div class="text-center">
+              <i class="fas fa-users text-2xl" style="color: #1452b1"></i>
+              <p class="text-xs mt-2" style="color: #1452b1; font-weight: 600">
+                COMMUNITY
+              </p>
+            </div>
+            <div class="text-center">
+              <i class="fas fa-dna text-2xl" style="color: #ffc00a"></i>
+              <p class="text-xs mt-2" style="color: #ffc00a; font-weight: 600">
+                FREEDOM
+              </p>
+            </div>
+          </div>
+          <h2
+            class="text-4xl md:text-5xl font-bold mb-4"
+            style="font-weight: 700"
+          >
+            HEAL <span style="color: #1452b1">SMARTER.</span> | EARN
+            <span style="color: #487319">FREELY.</span> | LIVE
+            <span style="color: #ffc00a">FULLY.</span>
+          </h2>
+          <p
+            class="text-gray-400 text-lg max-w-3xl mx-auto"
+            style="font-weight: 400"
+          >
+            Creating a future where wellness, wealth, community, and freedom
+            work together.
+          </p>
+        </div>
+
+        <!-- Bottom footer -->
+        <div
+          class="flex flex-col md:flex-row justify-between items-center pt-8 border-t text-sm text-gray-500"
+          style="border-color: rgba(255, 255, 255, 0.12)"
+        >
+          <p style="font-weight: 400">
+            © 2026 Rich & Well. All Rights Reserved.
+          </p>
+          <div class="flex space-x-6 gap-8 mt-4 md:mt-0 items-center">
+            <a
+              href="#"
+              class="hover:text-white transition"
+              style="font-weight: 400"
+              >Privacy Policy</a
+            >
+            <span class="text-gray-700">|</span>
+            <a
+              href="#"
+              class="hover:text-white transition"
+              style="font-weight: 400"
+              >Terms of Use</a
+            >
+            <span class="text-gray-700">|</span>
+            <a
+              href="#"
+              class="hover:text-white transition"
+              style="font-weight: 400"
+              >Disclaimer</a
+            >
+            <div class="flex items-center gap-2 ml-8">
+              <img src="images/logo.png" alt="Logo" class="h-10 w-auto" />
+              <span class="text-gray-400 text-sm" style="font-weight: 400">
+                Designed for Wellness. Built for Impact.
+              </span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>
